@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bytewise is a focused learning space for programming and IT fundamentals." />
+  <title>Bytewise — sharpen your developer instincts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="#home" aria-label="Bytewise home"><span class="brand-mark">&lt;/&gt;</span><span>bytewise</span></a><nav aria-label="Primary"><a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#setup">Quiz</a><a class="nav-link" href="#progress">Progress</a></nav><button class="header-cta" data-route="setup">Practice now <span>→</span></button></header>
+  <main id="main" tabindex="-1">
+    <section id="home" class="view active" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy"><p class="eyebrow"><span></span> Built for curious developers</p><h1 id="hero-title">Turn small wins into <em>real fluency.</em></h1><p class="hero-description">A focused practice space for programming, web development, and the IT essentials behind great software.</p><div class="hero-actions"><button class="button button-primary" data-route="setup">Start a practice set <span>→</span></button><button class="button button-secondary" data-scroll="topics">Explore topics <span>↓</span></button></div><div class="hero-proof"><div class="avatar-stack"><i>JS</i><i>CSS</i><i>SQL</i></div><span>Practical questions. Useful explanations.<br />No fluff.</span></div></div>
+        <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="learning-card"><div class="card-top"><span class="mini-logo">&lt;/&gt;</span><span>daily byte</span><span class="dots">•••</span></div><p class="tiny-label">JAVASCRIPT · MEDIUM</p><p class="visual-question">What does <code>Array.prototype.map()</code> return?</p><div class="mini-answer correct"><b>A</b> A new transformed array <span>✓</span></div><div class="mini-answer"><b>B</b> The original array</div><div class="mini-progress"><span></span></div><p class="streak">✦ &nbsp; You’re on a learning streak</p></div><div class="float-chip chip-one">⌘&nbsp; Stay curious</div><div class="float-chip chip-two">+12 XP</div></div>
+      </div>
+      <section id="topics" class="topic-section" aria-labelledby="topics-title"><div class="section-intro"><p class="eyebrow"><span></span> Find your next focus</p><h2 id="topics-title">A practical path through the stack.</h2><p>Pick a lane or keep it mixed. Every answer comes with context worth remembering.</p></div><div class="topic-grid"><article><span class="topic-icon yellow">{ }</span><h3>JavaScript</h3><p>Language fundamentals to async flows.</p><button data-preset="JavaScript">Explore <span>→</span></button></article><article><span class="topic-icon blue">&lt;/&gt;</span><h3>Web foundations</h3><p>Semantic HTML, CSS, and accessibility.</p><button data-preset="HTML & CSS">Explore <span>→</span></button></article><article><span class="topic-icon coral">⌘</span><h3>Developer workflow</h3><p>Git, APIs, databases, and more.</p><button data-preset="Git & GitHub">Explore <span>→</span></button></article></div></section>
+    </section>
+    <section id="setup" class="view setup-view" aria-labelledby="setup-title"><div class="setup-heading"><a class="back-link" href="#home">← Back home</a><p class="eyebrow"><span></span> Shape your session</p><h1 id="setup-title">What would you like to<br /><em>get sharper at?</em></h1><p>Choose your focus and we’ll build a balanced set of questions.</p></div><form id="setup-form" class="setup-card"><fieldset><legend>Pick a topic</legend><div class="choice-grid topic-choices" id="category-options"></div></fieldset><fieldset><legend>Choose a difficulty</legend><div class="choice-grid compact" id="difficulty-options"></div></fieldset><fieldset><legend>Set your pace</legend><div class="choice-grid compact" id="count-options"></div></fieldset><div class="setup-footer"><p id="setup-note">A focused round, with thoughtful feedback.</p><button class="button button-primary" type="submit">Build my quiz <span>→</span></button></div></form></section>
+    <section id="quiz" class="view quiz-view" aria-live="polite"></section>
+    <section id="results" class="view results-view" aria-live="polite"></section>
+    <section id="progress" class="view progress-view" aria-labelledby="progress-title"></section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
